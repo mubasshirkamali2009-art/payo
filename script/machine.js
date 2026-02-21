@@ -11,7 +11,24 @@ function getbalance() {
     console.log("current balance", Number(balance));
     return Number(balance)
 }
+
+//setvalue  on bewbalance on the hweader
 function setBalance(value){
     const balanceElement=document.getElementById("balance");
     balanceElement.innerText=value;
+}
+
+
+//   chide all show only button
+function showOnly(id){
+   
+    const addmoney=document.getElementById("add-money");
+    const cashout=document.getElementById("Cashout");
+    // console.log(`add Money- ${addmoney} , Cashout -  ${cashout}`);
+// shobay ke hide koro
+addmoney.classList.add("hidden")
+cashout.classList.add("hidden")
+// idwala element  tumi show koro
+const selected = document.getElementById(id);
+selected.classList.remove("hidden")
 }

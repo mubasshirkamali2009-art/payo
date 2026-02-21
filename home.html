@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>bikash  home</title>
+  <link rel="shortcut icon" href="assets/logo.png" type="image/x-icon">
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Outfit:wght@100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<style>
+  *{  font-family: "Outfit", sans-serif;
+}
+</style>
+</head>
+
+<body class="min-h-screen max-w-md bg-base-200 mx-auto ">
+ <header class="border-b-2 border-gray-300 bg-base-200 sticky top-0 z-10">
+    <section  class="w-11/12 mx-auto py-3  flex justify-between items-center">
+<div class="left flex">
+    <div  class="logo w-[60px]">
+<img src="./assets/logo.png" alt="">
+    </div>
+    <div class="balance info">
+        <h2 class="text-2xl font-bold">$ <span id="balance">5000</span></h2>
+        <p class="text-neutral/50">Available balance</p>
+    </div>
+</div>
+<div class="right">
+<a href="index.html" class="btn btn-soft" ><i class="fa-solid fa-arrow-right-from-bracket"></i>Login</a>
+
+</div>
+    </section>
+ </header>
+ <section class="w-11/12 mx-auto space-y-5">
+<h2 class="text-3xl  font-bold py-10">Welcome  to bik<span class="text-primary">ash</span></h2>
+     <p class="text-neutral/50">Enjoy easy and convenient financial services with us. <br> Cashout charge is low and </p>
+     <div class="buttons grid grid-cols-3 gap-3">
+<button class="btn flex-col h-full py-4 btn-soft ">
+    <img src="./assets/opt-1.png" alt="">
+    <h3 class="font-extrabold text-black">Add Money</h3>
+</button>
+<button  class="btn flex-col h-full py-4 btn-soft ">
+    <img src="./assets/opt-2.png" alt="">
+    <h3 class="font-extrabold text-black">Cashout</h3>
+</button>
+<button class="btn flex-col h-full py-4 btn-soft ">
+    <img src="./assets/opt-3.png" alt="">
+    <h3 class="font-extrabold text-black">Transfer Money</h3>
+</button>
+<button class="btn flex-col h-full py-4 btn-soft ">
+    <img src="./assets/opt-4.png" alt="">
+    <h3 class="font-extrabold text-black">Get  Bonus</h3>
+</button>
+<button class="btn flex-col h-full py-4 btn-soft ">
+    <img src="./assets/opt-5.png" alt="">
+    <h3 class="font-extrabold text-black">Pay Bill</h3>
+</button>
+<button class="btn flex-col h-full py-4 btn-soft ">
+    <img src="./assets/opt-6.png" alt="">
+    <h3 class="font-extrabold text-black">Transation</h3>
+</button>
+
+     </div>
+ </section>\
+ <section id="cashout"  class="w-11/12 mx-auto py-5 ">
+<h2  class="text-xl font-bold mt-5">Add  Money</h2>
+<div class="card-body py-10">
+        <fieldset class="fieldset">
+<label class="label text-black font-bold">Select Bank</label>
+           <select id="add-money-bank" class="select w-full bg-base-200 rounded-full">
+  <option value="Select  a Bank" disabled selected></option>
+  <option value="Islamic  bank">Islamic Bank</option>
+  <option value="Shunali bank">Shunali Bank</option>
+  <option value="Prubali bank">pubali Bank</option>
+  <option value="Rupali  bank">Rupali Bank</option>
+</select>
+
+          <label class="label text-black font-bold">
+            Bank  Account Number</label>
+          <input id="add-money-number" minlength="11" maxlength="11" type="text" class="rounded-full input bg-base-200 w-full" 
+          placeholder="Enter Bank 11 Digit Number" />
+          <br>
+          <label class="label text-black font-bold">
+            Amount to  Add</label>
+          <input id="add-amount" minlength="11" maxlength="11" type="number" class="rounded-full input bg-base-200 w-full bg-base-200 " placeholder="Enter amount to add" />
+          <br>
+          <label class="label text-black font-bold">4 Digit Pin</label>
+          <input id="add-money-pin" minlength="4" maxlength="4" type="password" pl class="input rounded-full bg-base-200 w-full" placeholder="Enter 4 Digit pin" />
+         
+          <button id="add-money-btn" class="btn btn-primary  rounded-full mt-4 font-bold text-xl">Add Money</button>
+        </fieldset>
+      </div>
+ </section>
+ <section id="Cashout" class="w-11/12 mx-auto  py-5  hidden">
+<h2  class="text-xl font-bold mt-5">Cashout</h2>
+<div class="card bg-base-100 w-full  shadow-x mt-5   rounded-2xl">
+      <div class="card-body py-10">
+        <fieldset class="fieldset">
+          <label class="label text-black font-bold">Agent Number</label>
+          <input id="cashout-number" minlength="11" maxlength="11" type="text" class="rounded-full input bg-base-200 w-full" placeholder="Enter Agent  11 Digit Number" />
+          <br>
+          <label class="label text-black font-bold">Amount</label>
+          <input id="cashout-amount" minlength="11" maxlength="11" type="number" class="rounded-full input bg-base-200 w-full" placeholder="Enter amount to withdrow" />
+          <br>
+          <label class="label text-black font-bold">4 Digit Pin</label>
+          <input id="cashout-pin" minlength="4" maxlength="4" type="password" pl class="input rounded-full bg-base-200 w-full" placeholder="Enter 4 Digit pin" />
+         
+          <button id="cashout-btn" class="btn btn-primary  rounded-full mt-4 font-bold text-xl">Withdeaw Money</button>
+        </fieldset>
+      </div> 
+      <script src="script/machine.js"></script>
+      <script src="script/cashout.js"></script>
+      <script src="script/Addmoney.js"></script>
+     
+
+ </section>
+</body>
+</html>
